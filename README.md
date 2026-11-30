@@ -10,18 +10,20 @@ The banner follows your GitHub theme. Switch between light and dark and the prim
 
 ## Current work
 
-I'm a Front-End Developer at KwikKart, where I build the component library and design tokens behind a retail web app and a smart shopping cart. The code is private, so here is its shape:
+I'm a Front-End Developer at KwikKart, where I build the front end of two products: a retail web app and the shopper interface of a smart shopping cart. The code is private, so here is its shape:
 
 | Area | What I build |
 | --- | --- |
-| Components | 20 React 19 components on Base UI and Tailwind CSS 4, modeled on IBM's Carbon Design System and documented in Storybook |
-| Design tokens | Three tiers (primitive, semantic, component) with 148 color primitives and 571 theme variables across light and dark modes, plus a CI check that fails the build when the code and the Figma variables disagree |
-| Accessibility | WCAG 2.2 AA as the target, with accessibility tests required on every pull request |
-| Testing | Playwright end-to-end tests and Storybook tests, with coverage floors enforced in CI |
+| Retail web app | A Next.js 16 and React 19 app with a library of 20 components on Base UI and Tailwind CSS 4, documented in Storybook |
+| Smart cart interface | A React 19 app with 30 Storybook-documented components on React Aria and Tailwind CSS 4, routed with TanStack Router and running in a Wails desktop shell |
+| Design tokens | 148 color primitives feeding 429 theme tokens in the web app and 136 in the cart, each in light and dark. The CSS is generated from Figma variable exports, and in the web app CI fails when the committed CSS drifts from them |
+| Accessibility | Component behavior follows the W3C ARIA patterns and IBM's Carbon guidance. In the web library every story runs as an axe-core test in Chromium, and a WCAG 2.2 AA violation fails CI |
+| Testing | More than 400 Playwright end-to-end tests on the web app, story tests in a real browser on both products, and line-coverage floors of 95% for the library and 91% for the app |
+| Design to code | 42 Figma Code Connect templates that tie components to their Figma source |
 
 ## Tools I use
 
-React, TypeScript, Next.js, Tailwind CSS, Base UI, React Aria, Storybook, Style Dictionary, Figma variables and Code Connect, Playwright and Vitest.
+React, TypeScript, Next.js, Tailwind CSS, Base UI, React Aria, TanStack Router and Query, Storybook, Style Dictionary, Figma variables and Code Connect, Playwright and Vitest.
 
 ## Contact
 
