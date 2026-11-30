@@ -20,15 +20,15 @@ I'm a Front-End Developer at KwikKart, where I build the front end of two produc
   </picture>
 </p>
 
-- **Component libraries.** 20 components for the web app on Base UI and 30 for the cart on React Aria, in React 19 and Tailwind CSS 4. Together they are documented in 300 Storybook stories.
+- **Component libraries.** 20 components for the web app on Base UI and 30 for the cart on React Aria, in React 19 and Tailwind CSS 4.
 
-- **Design tokens.** 148 color primitives feed 429 theme tokens in the web app and 136 in the cart, each in light and dark. The CSS is generated from Figma variable exports, and in the web app CI fails when the committed CSS drifts from them.
+- **Design tokens.** 148 color primitives feed the theme tokens, each in light and dark. The CSS is generated from Figma variable exports, and in the web app CI fails when the committed CSS drifts from them.
 
-- **Accessibility.** Component behavior follows the W3C ARIA patterns and IBM's Carbon guidance. In the web library every story runs as an axe-core test in Chromium, and a WCAG 2.2 AA violation fails CI.
+- **Accessibility.** Components follow the W3C ARIA patterns and IBM's Carbon guidance. Every story in the web library runs as an axe-core test, and a WCAG 2.2 AA violation fails CI.
 
-- **Testing and CI.** I built the pipelines for both apps. The web app runs nine checks on each push to main, including more than 400 Playwright end-to-end tests, Chromatic visual regression, secret scanning and a dependency audit. Line coverage cannot drop below 95% for the library or 91% for the app. Both apps also run their Storybook stories as browser tests.
+- **Testing and CI.** I built the pipelines for both apps. The web app runs nine checks on each push to main, including Playwright tests, Chromatic visual regression, secret scanning and a dependency audit, with line-coverage floors of 95% and 91%.
 
-- **Design to code.** 42 Figma Code Connect templates tie components to their Figma source.
+- **Design to code.** Code Connect templates tie components to their Figma source.
 
 ## Tools
 
@@ -40,4 +40,4 @@ The code and Storybook are private, and I'm glad to talk through how they are bu
 
 ---
 
-The graphics follow your GitHub theme. In the banner, switching between light and dark changes the primitive, while the semantic and component tokens stay the same.
+The graphics are set in IBM Plex and follow your GitHub theme. In the banner, switching between light and dark changes the primitive, while the semantic and component tokens stay the same.
