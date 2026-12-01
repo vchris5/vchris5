@@ -36,7 +36,7 @@ React, TypeScript, Next.js, Tailwind CSS, Base UI, React Aria, TanStack Router a
 
 ## Contact
 
-The code and Storybook are private, and I'm glad to talk through how they are built. Reach me on [LinkedIn](https://www.linkedin.com/in/christian-sabia-2206a8239/).
+The code and Storybook are private, and I'm glad to talk through how they are built. Reach me on [LinkedIn](https://www.linkedin.com/in/christian-sabia/).
 
 ---
 
