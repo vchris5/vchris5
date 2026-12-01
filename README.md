@@ -10,23 +10,23 @@ I'm a front-end developer in the New York City area. I build React component lib
 
 ## Current work
 
-I'm a Front-End Developer at KwikKart, where I build the front end of two products: a retail web app in Next.js 16, and the shopper interface of a smart shopping cart, a React 19 app that runs in a Wails desktop shell. The code is private, so here is a summary.
+I'm a Front-End Developer at KwikKart, where I build the front end of two products: a retailer web app in Next.js 16, and the shopper interface of a smart shopping cart, a React 19 app that runs in a Wails desktop shell. The code is private, so here is a summary.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vchris5/vchris5/main/assets/numbers-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vchris5/vchris5/main/assets/numbers-light.svg">
-    <img src="https://raw.githubusercontent.com/vchris5/vchris5/main/assets/numbers-light.svg" width="100%" alt="Current work in numbers: 50 React components, 300 Storybook stories, 565 design tokens, 42 Figma Code Connect templates, more than 400 end-to-end tests, and WCAG 2.2 AA checked in CI.">
+    <img src="https://raw.githubusercontent.com/vchris5/vchris5/main/assets/numbers-light.svg" width="100%" alt="Current work in numbers: 51 React components, 300 Storybook stories, 565 theme tokens, 43 Figma Code Connect templates, more than 400 end-to-end tests, and WCAG 2.2 AA checked in CI.">
   </picture>
 </p>
 
-- **Component libraries.** 20 components for the web app on Base UI and 30 for the cart on React Aria, in React 19 and Tailwind CSS 4.
+- **Component libraries.** 20 components for the web app on Base UI and 31 for the cart on React Aria, in React 19 and Tailwind CSS 4.
 
 - **Design tokens.** 148 color primitives feed the theme tokens, each in light and dark. The CSS is generated from Figma variable exports, and in the web app CI fails when the committed CSS drifts from them.
 
 - **Accessibility.** Components follow the W3C ARIA patterns and IBM's Carbon guidance. Every story in the web library runs as an axe-core test, and a WCAG 2.2 AA violation fails CI.
 
-- **Testing and CI.** I built the pipelines for both apps. The web app runs nine checks on each push to main, including Playwright tests, Chromatic visual regression, secret scanning and a dependency audit, with line-coverage floors of 95% and 91%.
+- **Testing and CI.** I built the pipelines for both apps. The web app runs seven CI jobs on each push to main, including Playwright tests, Chromatic visual regression, secret scanning and a dependency audit, with line-coverage floors of 95% and 91%.
 
 - **Design to code.** Code Connect templates tie components to their Figma source.
 
